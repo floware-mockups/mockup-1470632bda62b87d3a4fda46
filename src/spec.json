@@ -1,0 +1,307 @@
+{
+  "title": "Gestione interventi sul verde pubblico",
+  "description": "Smistamento e monitoraggio delle richieste di manutenzione per priorità e quartiere, con luoghi e coordinate di esempio.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "interventi-mappa",
+      "title": "Interventi sul territorio",
+      "description": "Mappa degli interventi richiesti e in corso, con riepilogo per priorità e stato.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        },
+        {
+          "label": "Completati",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Luogo",
+        "Coordinate",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-451",
+          "Parco delle Lanterne",
+          "45.0712, 11.7921",
+          "Nubi",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "VG-452",
+          "Viale dei Salici",
+          "45.0730, 11.7894",
+          "Lumo",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "VG-453",
+          "Giardino delle Vele",
+          "45.0688, 11.7942",
+          "Vela",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "VG-454",
+          "Piazza dei Muschi",
+          "45.0704, 11.7868",
+          "Nubi",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "VG-455",
+          "Passeggiata dei Rovi",
+          "45.0751, 11.7910",
+          "Lumo",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "VG-456",
+          "Boschetto delle Campane",
+          "45.0679, 11.7903",
+          "Vela",
+          "Media",
+          "Completata"
+        ],
+        [
+          "VG-457",
+          "Rotonda dei Germogli",
+          "45.0726, 11.7972",
+          "Nubi",
+          "Bassa",
+          "In lavorazione"
+        ],
+        [
+          "VG-458",
+          "Orto delle Nebbie",
+          "45.0697, 11.7881",
+          "Lumo",
+          "Media",
+          "Da assegnare"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Luogo",
+        "Coordinate",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-da-assegnare",
+      "title": "Richieste da assegnare",
+      "description": "Elenco delle segnalazioni in attesa di sopralluogo o assegnazione alla squadra.",
+      "metrics": [
+        {
+          "label": "In attesa",
+          "value": "3"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Luogo",
+        "Quartiere",
+        "Priorità",
+        "Data segnalazione",
+        "Nota intervento"
+      ],
+      "rows": [
+        [
+          "VG-451",
+          "Parco delle Lanterne",
+          "Nubi",
+          "Alta",
+          "12/06/2025",
+          "Ramo basso vicino al vialetto"
+        ],
+        [
+          "VG-455",
+          "Passeggiata dei Rovi",
+          "Lumo",
+          "Media",
+          "13/06/2025",
+          "Siepe da contenere sul lato nord"
+        ],
+        [
+          "VG-458",
+          "Orto delle Nebbie",
+          "Lumo",
+          "Media",
+          "14/06/2025",
+          "Verificare irrigazione dell'aiuola"
+        ],
+        [
+          "VG-459",
+          "Belvedere dei Pioppi",
+          "Vela",
+          "Bassa",
+          "14/06/2025",
+          "Panchina da liberare da rampicanti"
+        ],
+        [
+          "VG-460",
+          "Sentiero delle More",
+          "Nubi",
+          "Media",
+          "15/06/2025",
+          "Erba alta presso l'ingresso"
+        ],
+        [
+          "VG-461",
+          "Largo delle Fronde",
+          "Lumo",
+          "Bassa",
+          "15/06/2025",
+          "Raccogliere rami caduti"
+        ],
+        [
+          "VG-462",
+          "Parco delle Lanterne",
+          "Nubi",
+          "Media",
+          "16/06/2025",
+          "Controllare una giovane pianta"
+        ],
+        [
+          "VG-463",
+          "Giardino delle Vele",
+          "Vela",
+          "Bassa",
+          "16/06/2025",
+          "Rifinire il bordo dell'aiuola"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Luogo",
+        "Quartiere",
+        "Priorità",
+        "Data segnalazione",
+        "Nota intervento"
+      ]
+    },
+    {
+      "id": "squadre-e-programmazione",
+      "title": "Squadre e programmazione",
+      "description": "Interventi presi in carico con squadra assegnata e data prevista di completamento.",
+      "metrics": [
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero richiesta",
+        "Squadra",
+        "Quartiere",
+        "Intervento previsto",
+        "Data programmata",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-452",
+          "Squadra Glicine",
+          "Lumo",
+          "Potatura siepe",
+          "18/06/2025",
+          "In lavorazione"
+        ],
+        [
+          "VG-454",
+          "Squadra Felce",
+          "Nubi",
+          "Rimozione ramo basso",
+          "18/06/2025",
+          "In lavorazione"
+        ],
+        [
+          "VG-457",
+          "Squadra Glicine",
+          "Nubi",
+          "Pulizia aiuola",
+          "19/06/2025",
+          "In lavorazione"
+        ],
+        [
+          "VG-464",
+          "Squadra Felce",
+          "Vela",
+          "Rifinitura prato",
+          "19/06/2025",
+          "Da verificare"
+        ],
+        [
+          "VG-465",
+          "Squadra Loto",
+          "Lumo",
+          "Controllo impianto irriguo",
+          "20/06/2025",
+          "Da verificare"
+        ],
+        [
+          "VG-466",
+          "Squadra Loto",
+          "Nubi",
+          "Raccolta foglie",
+          "20/06/2025",
+          "Programmato"
+        ],
+        [
+          "VG-467",
+          "Squadra Glicine",
+          "Vela",
+          "Potatura alberello",
+          "21/06/2025",
+          "Programmato"
+        ],
+        [
+          "VG-468",
+          "Squadra Felce",
+          "Lumo",
+          "Ripristino bordo verde",
+          "21/06/2025",
+          "Programmato"
+        ]
+      ],
+      "form": [
+        "Numero richiesta",
+        "Squadra",
+        "Quartiere",
+        "Intervento previsto",
+        "Data programmata",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "mappa"
+}
